@@ -36,7 +36,7 @@ A **complete Edge AI-enabled smart waste segregation system** that automatically
 
 ## System Overview
 
-![images](images/basic-architecture.png)
+![images](basic-architecture.png)
 
 ### Key Achievements
 ✅ **Real-time waste classification** using Gemini 2.5 AI (Edge deployment)  
